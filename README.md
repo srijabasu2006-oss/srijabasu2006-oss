@@ -1,40 +1,32 @@
-Hi, I'm Srija Basu
+# Hi, I'm Srija Basu
 
-I'm a second year Computer Science and Engineering (AI & Machine Learning) student at SRM Institute of Science and Technology, Kattankulathur.
-I enjoy building things, figuring out how they work, and learning by working on projects. Lately, I've been spending most of my time with Python, JavaScript(TypeScript) and machine learning concepts.
+I'm a second-year Computer Science and Engineering (AI & Machine Learning) student at SRM Institute of Science and Technology, Kattankulathur.
 
-A Little About Me
+*I enjoy building things, figuring out how they work, and learning by working on projects. Lately, I've been spending most of my time with Python, JavaScript (TypeScript) and machine learning concepts.*
 
-• B.Tech CSE (AI and Machine Learning) student
-• Interested in machine learning, full-stack development, applied AI, and data science
-• Currently learning more about backend development, Physics-Informed Neural Networks (PINNs), and building useful applications
+## A little about me
 
-Projects
+* B.Tech CSE (AI and Machine Learning) student
+* Interested in machine learning, full-stack development, applied AI, and data science
+* Currently learning more about backend development, Physics-Informed Neural Networks (PINNs), and building useful applications
 
-Here are a few projects I've been working on:
-
-
-Projects
+## Projects
 
 Here are a few projects I've been working on:
 
-Project	What it does
-MediCare
-	A full-stack healthcare management platform built with Next.js, TypeScript, and Supabase. It features Elder/Caregiver portals, Gemini API prescription scanning, and multilingual voice reminders.
-Finora
-	A stock market tracking web app for Indian NSE and BSE stocks built with Node.js, Express.js, and SQLite for stock listings and watchlist management.
-Momentum
-	A Python desktop productivity suite built with Tkinter, SQLite, and Matplotlib to manage tasks and visualize productivity KPIs.
+| Project | What it does |
+| :---: | :--- |
+| MediCare | A full-stack healthcare management platform built with Next.js, TypeScript, and Supabase. It features Elder/Caregiver portals, Gemini API prescription scanning, and multilingual voice reminders. |
+| Finora | A stock market tracking web app for Indian NSE and BSE stocks built with Node.js, Express.js, and SQLite for stock listings and watchlist management. |
+| Momentum | A Python desktop productivity suite built with Tkinter, SQLite, and Matplotlib to manage tasks and visualize productivity KPIs. |
 
-ProjectsExport to Sheets
+## Tools & technologies
 
-Tools & Technologies
+* **Languages:** Python, Java, JavaScript, TypeScript, C, C++, SQL
+* **Web:** HTML, CSS, React, Next.js, Node.js, Express.js, Tailwind CSS, Bootstrap
+* **Data & ML:** Data Analysis, Machine Learning, Pandas, NumPy, scikit-learn, TensorFlow
+* **Other:** Git, GitHub, PostgreSQL, Supabase, SQLite, Jupyter, Kaggle
 
-• Languages: Python, Java, JavaScript, TypeScript, C, C++, SQL
-• Web: HTML, CSS, React, Next.js, Node.js, Express.js, Tailwind CSS, Bootstrap
-• Data & ML: Data Analysis, Machine Learning,Pandas, NumPy, scikit-learn, TensorFlow
-• Other: Git, GitHub, PostgreSQL, Supabase, SQLite, Jupyter, Kaggle
+## Currently learning
 
-Currently Learning
-
-• I'm working on improving my problem-solving, writing cleaner code, and understanding how to take projects from an idea to something people can actually use.
+I'm working on improving my problem-solving, writing cleaner code, and understanding how to take projects from an idea to something people can actually use.
