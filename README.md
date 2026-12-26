@@ -16,9 +16,9 @@ Here are a few projects I've been working on:
 
 | Project | What it does |
 | :---: | :--- |
-| MediCare | A full-stack healthcare management platform built with Next.js, TypeScript, and Supabase. It features Elder/Caregiver portals, Gemini API prescription scanning, and multilingual voice reminders. |
-| Finora | A stock market tracking web app for Indian NSE and BSE stocks built with Node.js, Express.js, and SQLite for stock listings and watchlist management. |
-| Momentum | A Python desktop productivity suite built with Tkinter, SQLite, and Matplotlib to manage tasks and visualize productivity KPIs. |
+| [MediCare](https://github.com/srijabasu2006-oss/MediCare) | A full-stack healthcare management platform built with Next.js, TypeScript, and Supabase. It features Elder/Caregiver portals, Gemini API prescription scanning, and multilingual voice reminders. [Try the app.]( https://medicare-srija.vercel.app/) |
+| [Finora](https://github.com/srijabasu2006-oss/FINORA) | A stock market tracking web app for Indian NSE and BSE stocks built with Node.js, Express.js, and SQLite for stock listings and watchlist management. |
+| [Momentum](https://github.com/srijabasu2006-oss/Momentum) | A Python desktop productivity suite built with Tkinter, SQLite, and Matplotlib to manage tasks and visualize productivity KPIs. |
 
 ## Tools & technologies
 
