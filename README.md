@@ -8,7 +8,7 @@ I'm a second-year Computer Science and Engineering (AI & Machine Learning) stude
 
 * B.Tech CSE (AI and Machine Learning) student
 * Interested in machine learning, full-stack development, applied AI, and data science
-* Currently learning more about backend development, Physics-Informed Neural Networks (PINNs), and building useful applications
+* Currently learning more about backend development and building useful applications
 
 ## Projects
 
